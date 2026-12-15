@@ -1,0 +1,59 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Retirada das Imagens no Lar",
+  "items": [
+    {
+      "title": "Preparar onikku para Deus, luvas, máscara e panos ou fronhas brancas.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Oração Amatsu Norito.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Na pausa silenciosa, comunicar o motivo e a duração da retirada.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Retirar o onikku.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Retirar a Imagem de Deus e envolvê-la em pano branco ou fronha.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Retirar o retrato de Meishu-Sama e envolvê-lo em pano branco ou fronha.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Guardar as imagens no local indicado.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

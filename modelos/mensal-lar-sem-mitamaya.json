@@ -1,0 +1,52 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto Mensal do Lar sem Mitamaya",
+  "items": [
+    {
+      "title": "LEDOR: Inicia-se o Culto Mensal de Gratidão de __/____ no lar da família _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oferendas — Seissen e donativo da família.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Amatsu Norito e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Ensinamento de Meishu-Sama.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Retirada das oferendas.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Encerra-se o Culto Mensal de Gratidão de __/____ no lar da família _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

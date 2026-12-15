@@ -1,0 +1,322 @@
+{
+  "format": "johrei-modelos-v1",
+  "models": [
+    {
+      "id": "culto-matinal",
+      "name": "Culto Matinal",
+      "category": "Cultos na unidade",
+      "description": "Abertura do dia, Diretriz, orações e leituras.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "culto-matinal.json",
+      "steps": 11,
+      "media": [
+        {
+          "id": "introducao",
+          "name": "Introdução Matinal/Vesperal"
+        }
+      ],
+      "order": 1,
+      "visible": true
+    },
+    {
+      "id": "culto-vesperal",
+      "name": "Culto Vesperal",
+      "category": "Cultos na unidade",
+      "description": "Gratidão pelo dia, preces, orações e leituras.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "culto-vesperal.json",
+      "steps": 16,
+      "media": [
+        {
+          "id": "introducao",
+          "name": "Introdução Matinal/Vesperal"
+        }
+      ],
+      "order": 2,
+      "visible": true
+    },
+    {
+      "id": "oracao-encerramento",
+      "name": "Oração de Encerramento",
+      "category": "Cultos na unidade",
+      "description": "Oração de fim de dia, agradecimentos e avisos.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "oracao-encerramento.json",
+      "steps": 6,
+      "media": [],
+      "order": 3,
+      "visible": true
+    },
+    {
+      "id": "culto-mensal",
+      "name": "Culto Mensal de Agradecimento",
+      "category": "Cultos na unidade",
+      "description": "Pifa, entrada com continuação em Oferendas, salmo, hino e música ambiente.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "culto-mensal.json",
+      "steps": 18,
+      "media": [
+        {
+          "id": "pifa",
+          "name": "Pifa - ( 5 minutos)"
+        },
+        {
+          "id": "entrada-oficiantes",
+          "name": "Entrada dos Oficiantes"
+        },
+        {
+          "id": "salmo-plano-divino",
+          "name": "Salmo 18 - Plano Divino"
+        },
+        {
+          "id": "retirada-oficiantes",
+          "name": "Retirada dos Oficiantes"
+        },
+        {
+          "id": "luz-oriente",
+          "name": "Luz do Oriente"
+        },
+        {
+          "id": "hino-luz-divina",
+          "name": "Hino da Luz Divina"
+        },
+        {
+          "id": "ambiente-pos-culto",
+          "name": "Ambiente pós-culto"
+        }
+      ],
+      "order": 4,
+      "visible": true
+    },
+    {
+      "id": "enlace-matrimonial",
+      "name": "Enlace Matrimonial",
+      "category": "Cerimônias familiares",
+      "description": "Alianças, Johrei, compromisso, assinatura e saída dos noivos.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "enlace-matrimonial.json",
+      "steps": 19,
+      "media": [
+        {
+          "id": "entrada-oficiantes",
+          "name": "Entrada dos Oficiantes"
+        },
+        {
+          "id": "ofertorio-chefe",
+          "name": "Ofertório Chefe do Cerimonial"
+        },
+        {
+          "id": "retirada-oficiantes",
+          "name": "Retirada dos Oficiantes"
+        }
+      ],
+      "order": 5,
+      "visible": true
+    },
+    {
+      "id": "culto-15-anos",
+      "name": "Culto de 15 Anos",
+      "category": "Cerimônias familiares",
+      "description": "Ofertório, Johrei e compromisso da aniversariante.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "culto-15-anos.json",
+      "steps": 15,
+      "media": [
+        {
+          "id": "entrada-oficiantes",
+          "name": "Entrada dos Oficiantes"
+        },
+        {
+          "id": "ofertorio-chefe",
+          "name": "Ofertório Chefe do Cerimonial"
+        },
+        {
+          "id": "retirada-oficiantes",
+          "name": "Retirada dos Oficiantes"
+        }
+      ],
+      "order": 6,
+      "visible": true
+    },
+    {
+      "id": "apresentacao",
+      "name": "Culto de Apresentação",
+      "category": "Cerimônias familiares",
+      "description": "Apresentação, Johrei e entrega do certificado.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "apresentacao.json",
+      "steps": 12,
+      "media": [],
+      "order": 7,
+      "visible": true
+    },
+    {
+      "id": "pedra-fundamental",
+      "name": "Culto de Lançamento da Pedra Fundamental",
+      "category": "Construção e consagração",
+      "description": "Consagração do terreno e lançamento da pedra.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "pedra-fundamental.json",
+      "steps": 9,
+      "media": [],
+      "order": 8,
+      "visible": true
+    },
+    {
+      "id": "cumeeira",
+      "name": "Culto da Cumeeira",
+      "category": "Construção e consagração",
+      "description": "Entrada de oferendas e ofertório dos representantes.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "cumeeira.json",
+      "steps": 12,
+      "media": [
+        {
+          "id": "ofertorio-chefe",
+          "name": "Ofertório Chefe do Cerimonial"
+        }
+      ],
+      "order": 9,
+      "visible": true
+    },
+    {
+      "id": "inauguracao-templo",
+      "name": "Culto de Inauguração e Consagração do Templo",
+      "category": "Construção e consagração",
+      "description": "Consagração, Salmo Gratidão e Hino da Luz Divina.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "inauguracao-templo.json",
+      "steps": 14,
+      "media": [
+        {
+          "id": "ofertorio-chefe",
+          "name": "Ofertório Chefe do Cerimonial"
+        },
+        {
+          "id": "salmo-gratidao",
+          "name": "Salmo Gratidão"
+        },
+        {
+          "id": "hino-luz-divina",
+          "name": "Hino da Luz Divina"
+        }
+      ],
+      "order": 10,
+      "visible": true
+    },
+    {
+      "id": "derrubada-unidade",
+      "name": "Cerimônia de Derrubada de Árvore — Unidade Religiosa",
+      "category": "Derrubada de árvore",
+      "description": "Cerimônia com identificação da unidade e da área.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "derrubada-unidade.json",
+      "steps": 7,
+      "media": [],
+      "order": 11,
+      "visible": true
+    },
+    {
+      "id": "derrubada-residencia",
+      "name": "Cerimônia de Derrubada de Árvore — Residência",
+      "category": "Derrubada de árvore",
+      "description": "Cerimônia no lar com identificação do proprietário.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "derrubada-residencia.json",
+      "steps": 7,
+      "media": [],
+      "order": 12,
+      "visible": true
+    },
+    {
+      "id": "mensal-lar-sem-mitamaya",
+      "name": "Culto Mensal do Lar sem Mitamaya",
+      "category": "No lar",
+      "description": "Oferendas da família, orações e ensinamento.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "mensal-lar-sem-mitamaya.json",
+      "steps": 6,
+      "media": [],
+      "order": 13,
+      "visible": true
+    },
+    {
+      "id": "mensal-lar-com-mitamaya",
+      "name": "Culto Mensal de Agradecimento do Lar com Mitamaya",
+      "category": "No lar",
+      "description": "Orações no Altar do Lar e diante do Mitamaya.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "mensal-lar-com-mitamaya.json",
+      "steps": 8,
+      "media": [],
+      "order": 14,
+      "visible": true
+    },
+    {
+      "id": "matinal-lar",
+      "name": "Culto Matinal no Lar",
+      "category": "No lar",
+      "description": "Orações e pausa silenciosa pela manhã.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "matinal-lar.json",
+      "steps": 5,
+      "media": [],
+      "order": 15,
+      "visible": true
+    },
+    {
+      "id": "vesperal-lar",
+      "name": "Culto Vesperal no Lar",
+      "category": "No lar",
+      "description": "Orações e pausa silenciosa ao fim do dia.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "vesperal-lar.json",
+      "steps": 5,
+      "media": [],
+      "order": 16,
+      "visible": true
+    },
+    {
+      "id": "retirada-imagens",
+      "name": "Retirada das Imagens no Lar",
+      "category": "No lar",
+      "description": "Preparação, oração e guarda das imagens.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "retirada-imagens.json",
+      "steps": 7,
+      "media": [],
+      "order": 17,
+      "visible": true
+    },
+    {
+      "id": "reentronizacao-imagens",
+      "name": "Reentronização das Imagens no Lar",
+      "category": "No lar",
+      "description": "Preparação e retorno das imagens ao lar.",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "reentronizacao-imagens.json",
+      "steps": 8,
+      "media": [],
+      "order": 18,
+      "visible": true
+    }
+  ]
+}

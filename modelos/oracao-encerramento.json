@@ -1,0 +1,52 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Oração de Encerramento",
+  "items": [
+    {
+      "title": "LEDOR: Boa-noite a todos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Inicia-se a Oração de Encerramento de __/__/____. Igreja _____, JC _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: A Deus e a Meishu-Sama, gratidão pelo dia e por servir na Obra Divina.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Amatsu Norito e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: A todos, nossos mais sinceros agradecimentos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Avisos.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

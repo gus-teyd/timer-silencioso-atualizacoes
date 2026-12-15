@@ -1,0 +1,66 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Reentronização das Imagens no Lar",
+  "items": [
+    {
+      "title": "Preparar o onikku para Deus.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Preparar a ikebana para Deus.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Purificar a parede e os pregos com o kiribi.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Entronizar a Imagem e o retrato.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Colocar o onikku para Deus.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Oração Amatsu Norito.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Na pausa silenciosa, comunicar o retorno da Imagem ao lar.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Retirar as oferendas.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

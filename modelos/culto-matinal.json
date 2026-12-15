@@ -1,0 +1,92 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto Matinal",
+  "items": [
+    {
+      "id": "",
+      "title": "Introdução Matinal/Vesperal",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "Introdução Matinal/Vesperal"
+    },
+    {
+      "title": "LEDOR: Bom-dia a todos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Diretriz",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Inicia-se o Culto Matinal de __/__/____. Igreja _____, JC _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Pedimos a Deus e a Meishu-Sama permissão e proteção para iniciar o dia.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Amatsu Norito e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Receberemos Johrei (se houver ministro adjunto).\n– Término do Johrei",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Leitura do Ensinamento e da Experiência de Fé.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Encerra-se o Culto Matinal de __/__/____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Desejamos a todos uma boa dedicação no dia de hoje!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Avisos.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

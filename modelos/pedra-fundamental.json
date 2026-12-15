@@ -1,0 +1,73 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto de Lançamento da Pedra Fundamental",
+  "items": [
+    {
+      "title": "LEDOR: Bom dia / Boa tarde / Boa noite a todos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Inicia-se a Cerimônia de Lançamento da Pedra Fundamental. Unidade _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração de Consagração do Terreno.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Consagração do Terreno.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Lançamento da Pedra Fundamental.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Ofertório de Gratidão pelos representantes das Igrejas _____, _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Amatsu Norito e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Encerramos o Lançamento da Pedra Fundamental. Unidade _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: A todos, nossos mais sinceros agradecimentos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

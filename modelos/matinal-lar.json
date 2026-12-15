@@ -1,0 +1,45 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto Matinal no Lar",
+  "items": [
+    {
+      "title": "Diante da Imagem da Luz Divina",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Oração Amatsu Norito e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Diante do Mitamaya — primeira entoação (2 vezes).",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Pausa silenciosa.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "Segunda entoação (2 vezes).",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

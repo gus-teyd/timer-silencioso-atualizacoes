@@ -1,0 +1,123 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto de Inauguração e Consagração do Templo",
+  "items": [
+    {
+      "title": "LEDOR: Bom dia / Boa tarde / Boa noite a todos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Inicia-se o Culto de Inauguração e Consagração do Templo _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oferendas.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração do Culto de Inauguração e Consagração do Templo.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "id": "",
+      "title": "Ofertório Chefe do Cerimonial",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Ofertório de Gratidão — Chefe do Cerimonial _____"
+    },
+    {
+      "title": "LEDOR: Representante dos participantes _____. Acompanhem na reverência.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Amatsu Norito e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "id": "",
+      "title": "Salmo Gratidão",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Salmo Gratidão"
+    },
+    {
+      "title": "LEDOR: Receberemos Johrei.\n– Término do Johrei.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Leitura de telegramas (opcional).",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Palavras de _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "id": "",
+      "title": "Hino da Luz Divina",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Hino da Luz Divina"
+    },
+    {
+      "title": "LEDOR: Encerra-se o Culto de Inauguração e Consagração do Templo _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: A todos, nossos mais sinceros agradecimentos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

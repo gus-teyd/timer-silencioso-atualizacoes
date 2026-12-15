@@ -1,0 +1,136 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto de 15 Anos",
+  "items": [
+    {
+      "title": "LEDOR: Congratulamo-nos com os presentes e a aniversariante!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Perante Deus e Meishu-Sama, inicia-se o Culto de 15 Anos de _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "id": "",
+      "title": "Entrada dos Oficiantes",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 1,
+      "pauseFadeSec": 1,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Entrada dos Oficiantes"
+    },
+    {
+      "id": "",
+      "title": "Entrada dos Oficiantes",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 10,
+      "pauseFadeSec": 1,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Oferendas (troca quando o último oferendista se virar)",
+      "continuesPrevious": true
+    },
+    {
+      "id": "",
+      "title": "Ofertório Chefe do Cerimonial",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Ofertório de Gratidão — Chefe do Cerimonial _____"
+    },
+    {
+      "title": "LEDOR: Ofertório de Gratidão da aniversariante.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Neste momento, _____ receberá Johrei.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Que _____ receba a luz e o amor de Meishu-Sama e sirva à Obra Divina.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Testemunharemos o compromisso de _____ perante Deus e Meishu-Sama.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Favor levantar.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Amatsu Norito e Oração do Senhor",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "id": "",
+      "title": "Retirada dos Oficiantes",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Retirada dos Oficiantes"
+    },
+    {
+      "title": "LEDOR: Encerra-se o Culto de 15 Anos de _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: À aniversariante, votos de felicidade. Agradecemos a todos os presentes!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Retirada da aniversariante.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

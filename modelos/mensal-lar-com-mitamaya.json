@@ -1,0 +1,66 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto Mensal de Agradecimento do Lar com Mitamaya",
+  "items": [
+    {
+      "title": "LEDOR: Bom dia / Boa tarde / Boa noite a todos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Inicia-se o Culto Mensal de Agradecimento no lar da família _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Diante do Altar do Lar — Amatsu Norito e Oração Messiânica.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Diante do Mitamaya — Amatsu Norito e Oração aos Antepassados.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Ensinamento de Meishu-Sama (Ensinamento do dia).",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Troca de Johrei entre os familiares.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Encerra-se o Culto Mensal de Gratidão no lar da família _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: A todos, nossos mais sinceros agradecimentos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

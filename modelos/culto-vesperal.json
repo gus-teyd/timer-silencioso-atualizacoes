@@ -1,0 +1,127 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto Vesperal",
+  "items": [
+    {
+      "id": "",
+      "title": "Introdução Matinal/Vesperal",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "Introdução Matinal/Vesperal"
+    },
+    {
+      "title": "LEDOR: Boa-noite a todos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Diretriz",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Inicia-se o Culto Vesperal de __/__/____. Igreja _____, JC _____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Agradecemos as bênçãos e a proteção recebidas.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Elevemos o pensamento e o sentimento a Deus e a Meishu-Sama pelas preces.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: ___ de agradecimento\n___ de pedidos de graças",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: ___ de elevação espiritual\n___ de aniversário de falecimento",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "(Se houver) Oremos por _____, completando ___ dias/anos de falecimento.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Que todos sejam agraciados e envoltos pelo infinito amor de Deus!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Oração Zengen Sanji e Oração Messiânica",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Receberemos Johrei (se houver ministro adjunto).\n– Término do Johrei",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Leitura do Ensinamento e da Experiência de Fé.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Encerra-se o Culto Vesperal de __/__/____.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: A todos, nossos mais sinceros agradecimentos!",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    },
+    {
+      "title": "LEDOR: Avisos.",
+      "kind": "MANUAL",
+      "id": "",
+      "file": "",
+      "sizeBytes": 0
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}
