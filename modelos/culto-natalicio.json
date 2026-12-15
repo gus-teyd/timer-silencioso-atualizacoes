@@ -1,0 +1,219 @@
+{
+  "format": "johrei-culto-v1",
+  "name": "Culto do Natalício de Meishu-Sama",
+  "items": [
+    {
+      "id": "",
+      "title": "Pifa - ( 5 minutos)",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "Trilha pré Culto, 5 min duração."
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Bom dia / Boa tarde / Boa noite a todos.",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Inicia-se o Culto do Natalício de Meishu-Sama de ____ — IMMB, Unid. ___",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "Entrada dos Oficiantes",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 1,
+      "pauseFadeSec": 1,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Entrada dos Oficiantes"
+    },
+    {
+      "id": "",
+      "title": "Entrada dos Oficiantes",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 10,
+      "pauseFadeSec": 1,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Oferendas (troca quando o último oferendista se virar)",
+      "continuesPrevious": true
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Oração do Culto do Natalício de Meishu-Sama",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Ofertório de Gratidão. Chefe do Cerimonial _____",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Representante dos participantes _____",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Pedimos a todos que acompanhem nas reverências, por gentileza.",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Oração Amatsu Norito, Oração Zengen Sanji e Oração Messiânica",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "Salmo 18 - Plano Divino",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Salmo — Plano Divino"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Por gentileza, queiram sentar-se. \n-Receberemos Johrei\n-Término do Johrei",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Leitura de Ensinamento de Meishu-Sama",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: (Se houver) Inicia-se a Cerimônia Especial de Outorga da Luz Divina.",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: (Se houver, após o Min. se posicionar) Outorga Especial da Luz Divina",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: (Se houver Outorga) Nome _____ / Nome _____",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "Retirada dos Oficiantes",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Retirada dos Oficiantes"
+    },
+    {
+      "id": "",
+      "title": "Luz do Oriente",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Luz do Oriente"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Experiência de Fé______",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Palavras do Responsável do(a) JC/Igreja/_____, Min./Rev._____",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "Hino da Luz Divina",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "LEDOR: Hino da Luz Divina"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: Encerra-se o Culto do Natalício de Meishu-Sama de ____ — IMMB, Unid. ___",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "LEDOR: A todos nossos mais sinceros agradecimentos",
+      "file": "",
+      "sizeBytes": 0,
+      "kind": "MANUAL"
+    },
+    {
+      "id": "",
+      "title": "Ambiente pós-culto",
+      "file": "",
+      "sizeBytes": 0,
+      "fadeInSec": 1,
+      "fadeOutSec": 2,
+      "pauseFadeSec": 2,
+      "holdRepeat": true,
+      "holdBack": true,
+      "stepName": "Trilha pós culto - Música Popular"
+    }
+  ],
+  "firstStartAtMs": null,
+  "texts": [],
+  "exclusiveTexts": [],
+  "publication": null
+}

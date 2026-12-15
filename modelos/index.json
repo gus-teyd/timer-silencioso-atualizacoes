@@ -317,6 +317,48 @@
       "media": [],
       "order": 18,
       "visible": true
+    },
+    {
+      "id": "culto-natalicio",
+      "name": "Culto do Natalício de Meishu-Sama",
+      "category": "Cultos na unidade",
+      "description": "Ofertório de Gratidão e Outorga Especial da Luz Divina (opcional).",
+      "version": 1,
+      "updated": "2026-12-15",
+      "file": "culto-natalicio.json",
+      "steps": 24,
+      "media": [
+        {
+          "id": "pifa",
+          "name": "Pifa - ( 5 minutos)"
+        },
+        {
+          "id": "entrada-oficiantes",
+          "name": "Entrada dos Oficiantes"
+        },
+        {
+          "id": "salmo-plano-divino",
+          "name": "Salmo 18 - Plano Divino"
+        },
+        {
+          "id": "retirada-oficiantes",
+          "name": "Retirada dos Oficiantes"
+        },
+        {
+          "id": "luz-oriente",
+          "name": "Luz do Oriente"
+        },
+        {
+          "id": "hino-luz-divina",
+          "name": "Hino da Luz Divina"
+        },
+        {
+          "id": "ambiente-pos-culto",
+          "name": "Ambiente pós-culto"
+        }
+      ],
+      "order": 19,
+      "visible": true
     }
   ]
 }
