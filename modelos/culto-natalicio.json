@@ -62,24 +62,34 @@
     },
     {
       "id": "",
-      "title": "LEDOR: Ofertório de Gratidão. Chefe do Cerimonial _____",
+      "title": "Ofertório Chefe do Cerimonial",
       "file": "",
       "sizeBytes": 0,
-      "kind": "MANUAL"
+      "stepName": "LEDOR: Ofertório de Gratidão. Chefe do Cerimonial _____"
     },
     {
       "id": "",
-      "title": "LEDOR: Representante dos participantes _____",
+      "title": "Ofertório Chefe do Cerimonial",
       "file": "",
       "sizeBytes": 0,
-      "kind": "MANUAL"
+      "stepName": "Pausa para Reverência",
+      "continuesPrevious": true
     },
     {
       "id": "",
-      "title": "LEDOR: Pedimos a todos que acompanhem nas reverências, por gentileza.",
+      "title": "Ofertório Chefe do Cerimonial",
       "file": "",
       "sizeBytes": 0,
-      "kind": "MANUAL"
+      "stepName": "LEDOR: Representante dos participantes _____",
+      "continuesPrevious": true
+    },
+    {
+      "id": "",
+      "title": "Ofertório Chefe do Cerimonial",
+      "file": "",
+      "sizeBytes": 0,
+      "stepName": "LEDOR: Pedimos a todos que acompanhem nas reverências, por gentileza.",
+      "continuesPrevious": true
     },
     {
       "id": "",

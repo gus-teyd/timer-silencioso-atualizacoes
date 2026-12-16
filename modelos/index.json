@@ -323,10 +323,10 @@
       "name": "Culto do Natalício de Meishu-Sama",
       "category": "Cultos na unidade",
       "description": "Ofertório de Gratidão e Outorga Especial da Luz Divina (opcional).",
-      "version": 1,
-      "updated": "2026-12-15",
+      "version": 2,
+      "updated": "2026-12-16",
       "file": "culto-natalicio.json",
-      "steps": 24,
+      "steps": 25,
       "media": [
         {
           "id": "pifa",
@@ -335,6 +335,10 @@
         {
           "id": "entrada-oficiantes",
           "name": "Entrada dos Oficiantes"
+        },
+        {
+          "id": "ofertorio-chefe",
+          "name": "Ofertório Chefe do Cerimonial"
         },
         {
           "id": "salmo-plano-divino",
